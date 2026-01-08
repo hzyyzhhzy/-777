@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huang.TRAP - 您的中国旅行指南</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html" class="logo-container">
+                <img src="images/logo.png" alt="Huang.TRAP Logo" class="logo-img">
+                <span class="logo-trip-text">Huang.TRAP</span>
+            </a>
+        </div>
+        
+        <nav class="city-nav">
+            <a href="beijing.html">北京</a>
+            <a href="shanghai.html">上海</a>
+            <a href="xian.html">西安</a>
+            <a href="chengdu.html">成都</a>
+            <a href="hangzhou.html">杭州</a>
+            <a href="harbin.html">哈尔滨</a>
+        </nav>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">首页</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <video autoplay muted loop playsinline class="back-video">
+            <source src="videos/bg-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <h1>探索中国最美城市</h1>
+            <p>从现代都市到千年古都，开启您的中国之旅</p>
+            
+            <div class="search-card">
+                <div class="tabs"><div class="tab-active">目的地</div></div>
+                <div class="search-input-wrapper">
+                    <div class="search-container">
+                        <div class="input-field">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" id="cityInput" placeholder="请输入城市名（如：北京）" autocomplete="off">
+                        </div>
+                        <button class="btn-start" onclick="goToCity()">开始 <i class="fas fa-search"></i></button>
+                    </div>
+                    <div id="suggestionBox" class="suggestion-box"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="city-section">
+        <div class="container">
+            <h2 class="section-title">热门中国城市</h2>
+            <div class="city-grid">
+                <a href="beijing.html" class="city-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/bj.jpg" alt="北京">
+                        <div class="city-overlay">
+                            <div class="city-center-text">
+                                <span class="cn-large">北 京</span>
+                                <span class="en-small">BEIJING</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-bottom-info">
+                        <span class="shop-name">北京</span>
+                        <i class="far fa-heart like-icon"></i>
+                    </div>
+                </a>
+
+                <a href="shanghai.html" class="city-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/sh.jpg" alt="上海">
+                        <div class="city-overlay">
+                            <div class="city-center-text">
+                                <span class="cn-large">上 海</span>
+                                <span class="en-small">SHANGHAI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-bottom-info">
+                        <span class="shop-name">上海</span>
+                        <i class="far fa-heart like-icon"></i>
+                    </div>
+                </a>
+
+                <a href="xian.html" class="city-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/xa.jpg" alt="西安">
+                        <div class="city-overlay">
+                            <div class="city-center-text">
+                                <span class="cn-large">西 安</span>
+                                <span class="en-small">XI'AN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-bottom-info">
+                        <span class="shop-name">西安</span>
+                        <i class="far fa-heart like-icon"></i>
+                    </div>
+                </a>
+
+                <a href="chengdu.html" class="city-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/cd.jpg" alt="成都">
+                        <div class="city-overlay">
+                            <div class="city-center-text">
+                                <span class="cn-large">成 都</span>
+                                <span class="en-small">CHENGDU</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-bottom-info">
+                        <span class="shop-name">成都</span>
+                        <i class="far fa-heart like-icon"></i>
+                    </div>
+                </a>
+
+                <a href="hangzhou.html" class="city-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/hz.jpg" alt="杭州">
+                        <div class="city-overlay">
+                            <div class="city-center-text">
+                                <span class="cn-large">杭 州</span>
+                                <span class="en-small">HANGZHOU</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-bottom-info">
+                        <span class="shop-name">杭州</span>
+                        <i class="far fa-heart like-icon"></i>
+                    </div>
+                </a>
+
+                <a href="harbin.html" class="city-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/hrb.jpg" alt="哈尔滨">
+                        <div class="city-overlay">
+                            <div class="city-center-text">
+                                <span class="cn-large">哈尔滨</span>
+                                <span class="en-small">HARBIN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-bottom-info">
+                        <span class="shop-name">哈尔滨</span>
+                        <i class="far fa-heart like-icon"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container-narrow">
+            <h2 class="section-title-center">常见问题</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question"><span>从北京到上海最推荐的交通方式？</span><i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer"><p>首选京沪高铁，仅需4.5-6小时。两地间也有密集航班往返。</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><span>上海和杭州可以当天往返吗？</span><i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer"><p>可以。高铁约1小时左右，非常适合一日游。</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><span>西安和成都之间旅行方便吗？</span><i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer"><p>非常方便。西成高铁仅需3至4小时。上午看兵马俑，下午吃火锅。</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column brand-info">
+                <h3>漫游中国指南</h3>
+                <p>Huang.TRAP，是一个专注于减少中国旅游信息差，提升入境自由行旅游体验的旅游品牌，致力于向世界传播中国文化，发现真实美好的中国；</p>
+                
+            </div>
+
+            <div class="footer-column">
+                <h3>公司</h3>
+                <ul>
+                    <li><a href="#">漫游指南</a></li>
+                    <li><a href="#">服务条款</a></li>
+                    <li><a href="#">隐私政策</a></li>
+                    <li><a href="#">意见反馈</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>公司</h3>
+                <ul>
+                    <li><a href="#">关于我们</a></li>
+                    <li><a href="#">服务条款</a></li>
+                    <li><a href="#">隐私政策</a></li>
+                    <li><a href="#">意见反馈</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>Copyright © 2026 Huang.TRAP All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ 折叠交互
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const parent = item.parentElement;
+                const isOpen = parent.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+                if (!isOpen) parent.classList.add('active');
+            });
+        });
+
+        // 搜索建议数据
+        const cityData = [
+            { name: "北京", en: "Beijing", url: "beijing.html", img: "images/bj.jpg" },
+            { name: "上海", en: "Shanghai", url: "shanghai.html", img: "images/sh.jpg" },
+            { name: "西安", en: "Xi'an", url: "xian.html", img: "images/xa.jpg" },
+            { name: "成都", en: "Chengdu", url: "chengdu.html", img: "images/cd.jpg" },
+            { name: "杭州", en: "Hangzhou", url: "hangzhou.html", img: "images/hz.jpg" },
+            { name: "哈尔滨", en: "Harbin", url: "harbin.html", img: "images/hrb.jpg" }
+        ];
+
+        const cityInput = document.getElementById('cityInput');
+        const suggestionBox = document.getElementById('suggestionBox');
+
+        cityInput.addEventListener('input', function() {
+            const val = this.value.trim();
+            suggestionBox.innerHTML = ''; 
+            suggestionBox.style.display = 'none';
+            const match = cityData.find(city => city.name === val);
+            if (match) {
+                suggestionBox.innerHTML = `
+                    <div class="suggestion-item" onclick="window.location.href='${match.url}'">
+                        <img src="${match.img}">
+                        <div class="info"><span class="cn">${match.name}</span><span class="en">${match.en}</span></div>
+                    </div>`;
+                suggestionBox.style.display = 'block';
+            }
+        });
+
+        function goToCity() {
+            const val = cityInput.value.trim();
+            const match = cityData.find(city => city.name === val);
+            if (match) window.location.href = match.url;
+            else alert("请输入精确的城市名！");
+        }
+    </script>
+</body>
+</html>
